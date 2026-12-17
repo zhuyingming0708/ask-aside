@@ -1,0 +1,18 @@
+id: ask-aside
+name: Ask Aside
+version: 1.0.0
+description: 旁支问答：基于手动粘贴的引文或承接来源会话上下文，在独立页面中进行不打断主会话的提问
+author: OpenJiuwen
+min_jiuwenswarm_version: "0.2.9"
+package_type: application
+requires_transport: true
+dependencies: {}
+permissions: []
+frontend:
+  - id: ask-aside-page
+    nav_key: app:ask-aside
+    title: 问答
+    render_mode: iframe
+    entrypoint: index.html
+    position: 85
+    placement: right

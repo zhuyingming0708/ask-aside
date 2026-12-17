@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>问答</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header">
+    <span class="brand" id="title">问答</span>
+    <span class="badge off" id="strategyBadge">—</span>
+    <span class="spacer"></span>
+    <button class="btn" id="newBtn" type="button">新对话</button>
+  </header>
+
+  <section class="config">
+    <div class="row" id="sourceRow">
+      <label for="sourceSelect">来源会话</label>
+      <select id="sourceSelect"></select>
+      <div class="seg" id="strategySeg" role="group" aria-label="策略">
+        <button type="button" id="quoteBtn" class="on">仅引文</button>
+        <button type="button" id="inheritBtn">承接上下文</button>
+      </div>
+    </div>
+    <div class="quote-wrap" id="quoteWrap">
+      <label for="quoteInput">引文（手动粘贴，可选）</label>
+      <textarea id="quoteInput" rows="3" maxlength="4000" placeholder=""></textarea>
+      <div class="quote-meta">
+        <span class="error" id="quoteError"></span>
+        <span id="quoteCount">0/2000</span>
+      </div>
+    </div>
+    <div class="hint" id="hint"></div>
+  </section>
+
+  <div class="banner" id="banner"></div>
+
+  <main class="chat" id="chat">
+    <div class="empty" id="empty">选择来源会话或粘贴引文后，在这里提问。</div>
+  </main>
+
+  <footer class="composer">
+    <div class="input-row">
+      <textarea id="input" rows="2" placeholder="输入问题"></textarea>
+      <button class="btn primary send" id="sendBtn" type="button">发送</button>
+    </div>
+    <div class="status">
+      <span id="connStatus">正在连接插件服务…</span>
+      <span id="shortcutHint">Enter 发送，Shift+Enter 换行</span>
+    </div>
+    <div class="status"><span class="error" id="inputError"></span></div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
